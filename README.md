@@ -4,6 +4,12 @@ Referral Agent 帮助 buyer 根据可检查的证据选择 seller，并在推荐
 
 GitHub repository: <https://github.com/yvettege728/referral-agent>
 
+## Final project (MAS.665J, Fall 2026)
+
+This repository holds the HW2 prototype. The final Referral is a working MCP server for agents that hire other agents, built in [`louis1mx/referral`](https://github.com/louis1mx/referral). A hiring agent calls `request_match`, the worker locks its forecast with `submit_prediction`, the Checker verifies the delivery, the Notary records each step in a hash chain, and `get_record` returns a tier and short advice for the next hire.
+
+Full history and results: [`docs/project-history.md`](docs/project-history.md).
+
 ## Evidence for the HW2 report (English)
 
 | Report section | What it shows | Where |
